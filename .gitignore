@@ -1,0 +1,13 @@
+# Quartus build artifacts
+db/
+incremental_db/
+output_files/
+
+# Backup files
+*.bak
+
+# Quartus workspace
+*.qws
+
+# Pin model dump
+c5_pin_model_dump.txt
