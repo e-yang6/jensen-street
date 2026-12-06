@@ -268,10 +268,10 @@ A drawing FSM (IDLE → LOAD → DRAW → NEXT) redraws the screen whenever the 
 | `jensen.mif` | Background image for the VGA adapter |
 | `jensen.mem` | The same image for `background_rom` |
 
-The VGA adapter (`vga_adapter.v`, `vga_address_translator.v`, `vga_controller.v`, `vga_pll.v`) is ECE241 course material and isn't included in this repo. Get those four files from the course, put them next to `project.v`, and make sure the `VERILOG_FILE` entries in `project.qsf` point to them.
+The VGA adapter (`vga_adapter.v`, `vga_address_translator.v`, `vga_controller.v`, `vga_pll.v`) is ECE241 course material and isn't included in this repo. Get those four files from the course and put them in a `vga_adapter/` folder next to `project.v`. `project.qsf` already expects them there.
 
 1. Clone the repo and open `project.qpf` in Quartus Prime.
-2. Add the VGA adapter files as described above.
+2. Add the VGA adapter files to `vga_adapter/` as described above.
 3. Compile (Processing → Start Compilation).
 4. Program the board with `output_files/project.sof` (Tools → Programmer).
 5. Connect a VGA monitor, press KEY[0] to reset, and the scripted market starts trading.
